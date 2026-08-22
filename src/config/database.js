@@ -9,3 +9,5 @@ async function connectToDB() {
     process.exit(1);
   }
 }
+
+module.exports = connectToDB;
