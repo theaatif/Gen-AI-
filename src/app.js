@@ -1,8 +1,13 @@
-const express = require("express")
+const express = require("express");
+const authRouter = require("./routes/auth.routes");
 
-const app = express()
+const app = express();
 
-app.use(express.json())
+app.use(express.json());
 
 
-module.exports = app
+app.use("/api/auth", authRouter);
+
+
+
+module.exports = app;
